@@ -1,6 +1,7 @@
 from django.shortcuts import render,redirect
 from .models import University
 from django.db import connection
+from django.contrib.auth import logout
 
 # Create your views here.
 
@@ -71,6 +72,25 @@ def DeleteUniversity(request, uid):
         unidata.delete()
 
     return redirect('showall')
+
+def Home(request):
+    return render(request, 'home.html')
+
+def LoginPage(request):
+    return render(request,'login.html')
+
+def login1(request):
+    return redirect('home')
+
+
+def Logout(request):
+    logout(request)
+    return redirect('loginpage')
+
+
+
+
+
 
 
 

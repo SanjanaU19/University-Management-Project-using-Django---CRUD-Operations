@@ -98,7 +98,6 @@
                             Register Uni
                         </a>
                     </div>
-
                 </div>
             </form>
 
@@ -121,6 +120,7 @@
                 <th>City</th>
                 <th>State</th>
                 <th>Delete</th>
+                <th>Update</th>
             </tr>
         </thead>
 
@@ -149,6 +149,19 @@
 
                         <button type="submit" class="btn btn-danger">
                             Delete
+                        </button>
+
+                    </form>
+                </td>
+
+                 <td>
+                    <form method="POST"
+                          action="{% url 'updateuniversity' u.uid %}">
+
+                        {% csrf_token %}
+
+                        <button type="submit" class="btn btn-danger">
+                            Update
                         </button>
 
                     </form>

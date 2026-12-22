@@ -12,4 +12,11 @@ urlpatterns = [
     path('update/<int:uid>/', views.updateUniversity, name='updateuniversity'),
 
     path('delete/<int:uid>/', views.DeleteUniversity, name='deleteuniversity'),
+
+    path('loginpage/', views.LoginPage, name='loginpage'),
+    path('homepage/', views.Home, name='home'),
+
+    path('logoutpage/', views.Logout, name='logoutpage'),
+
+    path('login1/', views.login1, name='login1'),
 ]
